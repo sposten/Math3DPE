@@ -14,9 +14,9 @@ The layout: **Part 1** covers coordinate systems and the convention mess. **Part
 
 *Last updated: December 2026. The math is settled, but engines and file formats do change their conventions between versions, so check the tables in Sections 4 and 18 against the current documentation for the tool you use.*
 
----
-
 ## Part 1: Spaces, Points and Conventions
+
+<style>p:has(> img:only-child) { break-after: avoid; } .mermaid-figure:has(+ p > em:first-child) { break-after: avoid; }</style>
 
 ### 1. Why 3D Math? (And the 90-Second History Lesson)
 
@@ -365,8 +365,6 @@ When you meet an unknown matrix library, don't read forum arguments. Build a tra
 > **NumPy and rows of points.** We often store many points as rows of an $N\times3$ array, one per vertex. To transform them all at once, use the transposed form: `P @ R.T + t`. That isn't a change of convention, just $(R\mathbf{p})^\mathsf{T} = \mathbf{p}^\mathsf{T}R^\mathsf{T}$ applied to every row.
 
 > **Try It Yourself (5 mins):** You receive 16 floats from a file: `1 0 0 0  0 1 0 0  0 0 1 0  5 6 7 1`. (a) If the file says "column-major, column vectors," what does the matrix do? (b) What if it says "row-major, row vectors"? (c) What happens if you load it with `np.array(f).reshape(4, 4)` and use it with this guide's conventions, and what's the fix?
-
----
 
 ## Part 2: Building Transforms, From Model to Pixel
 
@@ -888,8 +886,6 @@ Then hunt down shaders that assume "bigger means farther": shadow bias, fog, sof
 
 > **Try It Yourself (6 mins):** (a) Your game has near = 0.01, far = 1000, and z-fighting at 50 m. By what factor does raising near to 0.1 improve things? What about lowering far to 200? (b) With reversed infinite depth and near = 0.1, what distance has depth 0.5? Depth 0.001? (c) A shader reads reversed infinite depth $z$. Write the formula for distance.
 
----
-
 ## Part 3: Rotation, Done Properly
 
 ### 15. Rotation Matrices, Axis–Angle and Rodrigues' Formula
@@ -1389,8 +1385,6 @@ Nothing pushed it. The flips come out of four lines of quaternion stepping. (*Th
 
 > **Try It Yourself (6 mins):** (a) A wheel turns at 300 rpm about its axle, the X axis. Write $\boldsymbol\omega$. How fast does a point 0.3 m from the axle move? (b) At 60 fps, how many degrees does it turn per frame? (c) Change the inertia example so it spins about the *largest*-moment axis (put the 12 in the wrong slot on purpose: $L = (0.01, 0.01, 18)$) and track the Z axis. Does it still flip?
 
----
-
 ## Part 4: The Geometry Toolbox
 
 ### 22. Rays, Planes and Distances
@@ -1862,8 +1856,6 @@ It avoids trigonometry altogether, with one special case: exactly opposite direc
 
 > **Try It Yourself (6 mins):** (a) $L_1 = 1$, $L_2 = 0.9$, target at distance 1.3. What's the elbow's bend? (b) What are the nearest and farthest reachable distances for that arm? (c) Do one backward pass of FABRIK by hand for a 2D chain with joints at $x = 0, 1, 2$ on a line and target $x = 1.5$. Where does the root end up?
 
----
-
 ## Part 5: Project Gofer, a Robot Arm That Goes for Whatever You Click
 
 ### 30. The Plan, and Meshes You Can Trust
@@ -2282,8 +2274,6 @@ What's missing, if you want to keep going: shadows (render depth from the light'
 
 > **Try It Yourself (10 mins):** Break it on purpose. Make each of these small changes to `pe3d.py`, run the tests, and note which fail: (a) flip one sign in `rot_y`; (b) swap the two arguments of the `true_up` cross product in `look_at_pose`; (c) remove the `if a @ b < 0` in `nlerp`. Undo each one. Did the tests catch all three? If one slipped through, write the test that would have caught it.
 
----
-
 ## Part 6: When It Goes Wrong, and Where to Go Next
 
 ### 37. Floating-Point Trouble and Large Worlds
@@ -2519,8 +2509,6 @@ Say which space a number is in. Build a TRS and read it back. Derive a projectio
 
 > **Try It Yourself (as long as you like):** Take the phone from Section 1. Write the matrix for each of the two turns, multiply them in both orders, and check that the math agrees with your hands. Then add something new to Project Gofer: a second light, a taller block, stacking. You have every tool it needs.
 
----
-
 ## Appendix A: The "Pro Enough" 3D Math Cheat Sheet
 
 ### Our Conventions
@@ -2651,8 +2639,6 @@ $$
 5. Quaternion: length 1. "No rotation" has $w = \pm1$.
 6. Bind pose: skinning changes nothing.
 7. Mesh: signed volume is positive.
-
----
 
 ## Appendix B: The "Pro Enough" Glossary
 
@@ -2917,8 +2903,6 @@ $$
 - **Z-buffer:** The nearest depth so far at every pixel.
 - **Z-fighting:** Flicker where two surfaces are closer together than depth precision can tell.
 
----
-
 ## Appendix C: Where to Learn More
 
 ### Books
@@ -2970,8 +2954,6 @@ $$
 ### Within the Series
 
 *The "Pro Enough" Guide to Linear Algebra*, *Trigonometry*, *Calculus*, *Physics*, *Python*, *C*, *Rust*, *3D Printing & CAD*, *3D Modeling*, *Organic Modeling & Digital Sculpting* and *Modern GPU Design*
-
----
 
 ## Appendix D: Answers to the Try It Yourself Problems
 
