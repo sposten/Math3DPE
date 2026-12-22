@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="438.089417pt" height="207.528779pt" viewBox="0 0 438.089417 207.528779" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 207.528779 
+L 438.089417 207.528779 
+L 438.089417 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 103.193898 178.490305 
+L 148.828005 178.490305 
+L 148.828005 168.983199 
+L 103.193898 168.983199 
+z
+" clip-path="url(#p1efdb0c6ef)" style="fill: #ffffff; stroke: #64748b; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 89.439173 134.865891 
+L 126.820445 108.691243 
+L 121.367393 100.903478 
+L 83.986121 127.078126 
+z
+" clip-path="url(#p1efdb0c6ef)" style="fill: #dbeafe; stroke: #2563eb; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 53.150026 107.020249 
+L 68.75781 64.138216 
+L 59.824053 60.886594 
+L 44.216269 103.768628 
+z
+" clip-path="url(#p1efdb0c6ef)" style="fill: #93c5fd; stroke: #2563eb; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <defs>
+     <path id="me6638bbb8e" d="M -5.5 0 
+L 5.5 0 
+M 0 5.5 
+L 0 -5.5 
+" style="stroke: #0f172a; stroke-width: 2"/>
+    </defs>
+    <g clip-path="url(#p1efdb0c6ef)">
+     <use xlink:href="#me6638bbb8e" x="27.137053" y="178.490305" style="fill: #0f172a; stroke: #0f172a; stroke-width: 2"/>
+    </g>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #0f172a" x="160.9971" y="176.324643" transform="rotate(-0 160.9971 176.324643)">0°</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #0f172a" x="134.062258" y="100.405345" transform="rotate(-0 134.062258 100.405345)">35°</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #0f172a" x="68.453007" y="53.665087" transform="rotate(-0 68.453007 53.665087)">70°</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 9.5px; font-family: 'Arial'; text-anchor: middle; fill: #0f172a" x="25.235632" y="192.941105" transform="rotate(-0 25.235632 192.941105)">origin</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 10.5px; font-family: 'Arial'; fill: #0f172a" transform="translate(25.108667 12.751274)">Rotate about the world origin:</text>
+    <text style="font-size: 10.5px; font-family: 'Arial'; fill: #0f172a" transform="translate(56.429839 24.179458)">the door flies off</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_5">
+    <path d="M 353.90973 178.490305 
+L 399.543837 178.490305 
+L 399.543837 168.983199 
+L 353.90973 168.983199 
+z
+" clip-path="url(#p9518a3b8ba)" style="fill: #ffffff; stroke: #64748b; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 353.90973 178.490305 
+L 391.291002 152.315657 
+L 385.83795 144.527892 
+L 348.456678 170.70254 
+z
+" clip-path="url(#p9518a3b8ba)" style="fill: #dbeafe; stroke: #2563eb; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 353.90973 178.490305 
+L 369.517514 135.608271 
+L 360.583757 132.35665 
+L 344.975973 175.238683 
+z
+" clip-path="url(#p9518a3b8ba)" style="fill: #93c5fd; stroke: #2563eb; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_2">
+    <g clip-path="url(#p9518a3b8ba)">
+     <use xlink:href="#me6638bbb8e" x="277.852886" y="178.490305" style="fill: #0f172a; stroke: #0f172a; stroke-width: 2"/>
+    </g>
+   </g>
+   <g id="line2d_3">
+    <defs>
+     <path id="m57325d1823" d="M 0 4.5 
+C 1.193414 4.5 2.338109 4.025852 3.181981 3.181981 
+C 4.025852 2.338109 4.5 1.193414 4.5 0 
+C 4.5 -1.193414 4.025852 -2.338109 3.181981 -3.181981 
+C 2.338109 -4.025852 1.193414 -4.5 0 -4.5 
+C -1.193414 -4.5 -2.338109 -4.025852 -3.181981 -3.181981 
+C -4.025852 -2.338109 -4.5 -1.193414 -4.5 0 
+C -4.5 1.193414 -4.025852 2.338109 -3.181981 3.181981 
+C -2.338109 4.025852 -1.193414 4.5 0 4.5 
+z
+" style="stroke: #ea580c; stroke-width: 2.2"/>
+    </defs>
+    <g clip-path="url(#p9518a3b8ba)">
+     <use xlink:href="#m57325d1823" x="353.90973" y="178.490305" style="fill: #ffffff; stroke: #ea580c; stroke-width: 2.2"/>
+    </g>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #0f172a" x="411.712932" y="176.324643" transform="rotate(-0 411.712932 176.324643)">0°</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #0f172a" x="398.532815" y="144.029758" transform="rotate(-0 398.532815 144.029758)">35°</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 10px; font-family: 'Arial'; text-anchor: middle; fill: #0f172a" x="369.212711" y="125.135142" transform="rotate(-0 369.212711 125.135142)">70°</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 9.5px; font-family: 'Arial'; text-anchor: middle; fill: #0f172a" x="275.951464" y="192.941105" transform="rotate(-0 275.951464 192.941105)">origin</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 9.5px; font-family: 'Arial'; text-anchor: middle; fill: #ea580c" x="353.90973" y="194.462242" transform="rotate(-0 353.90973 194.462242)">hinge (pivot)</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 10.5px; font-family: 'Arial'; fill: #0f172a" transform="translate(289.823132 12.751274)">Rotate about the hinge:</text>
+    <text style="font-size: 10.5px; font-family: 'Arial'; fill: #0f172a" transform="translate(309.378562 24.179458)">the door opens</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p1efdb0c6ef">
+   <rect x="4.32" y="30.179458" width="178.733585" height="173.029321"/>
+  </clipPath>
+  <clipPath id="p9518a3b8ba">
+   <rect x="255.035832" y="30.179458" width="178.733585" height="173.029321"/>
+  </clipPath>
+ </defs>
+</svg>
