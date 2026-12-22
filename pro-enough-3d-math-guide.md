@@ -14,6 +14,8 @@ The layout: **Part 1** covers coordinate systems and the convention mess. **Part
 
 *Last updated: December 2026. The math is settled, but engines and file formats do change their conventions between versions, so check the tables in Sections 4 and 18 against the current documentation for the tool you use.*
 
+---
+
 ## Part 1: Spaces, Points and Conventions
 
 <style>p:has(> img:only-child) { break-after: avoid; } .mermaid-figure:has(+ p > em:first-child) { break-after: avoid; }</style>
